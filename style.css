@@ -1,0 +1,185 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin: 25px 0;
+  font-weight: 600;
+}
+
+/* ===== ADD ITEM CARD ===== */
+.form-box {
+  width: 340px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.form-box h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  outline: none;
+  border-color: #2d89ef;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #2d89ef, #1b5fa7);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  opacity: 0.9;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+/* ===== CATEGORY BOX ===== */
+.box {
+  width: 200px;
+  height: 130px;
+  border-radius: 14px;
+  color: white;
+  text-align: center;
+  cursor: pointer;
+  padding: 25px 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.box h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.box p {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+/* Different colors */
+.box:nth-child(1) {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+.box:nth-child(2) {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+.box:nth-child(3) {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+.box:hover {
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* ===== TABLE (Category + Invoice) ===== */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+th {
+  background: #2d89ef;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f2f6ff;
+}
+
+button {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  background: #2d89ef;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ===== LINKS ===== */
+a {
+  display: inline-block;
+  margin: 20px;
+  text-decoration: none;
+  color: #2d89ef;
+  font-weight: 500;
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+.box {
+  padding: 30px 20px;
+  border-radius: 14px;
+  color: white;
+  text-align: center;
+  cursor: pointer;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}

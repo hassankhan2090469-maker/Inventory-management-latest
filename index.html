@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Inventory Management Dashboard</h1>
+<p style="text-align:center;color:#666;">
+  Manage stock, sales, and invoices professionally
+</p>
+
+
+  <!-- Add Item Form -->
+  <div class="form-box">
+    <h3>Add Item</h3>
+    <input type="text" id="itemName" placeholder="Item Name">
+    
+    <select id="category">
+      <option value="">Select Category</option>
+      <option value="Processor">Processor</option>
+      <option value="Laptop">Laptop</option>
+      <option value="Mobile">Mobile</option>
+      <option value="Printer">Printer</option>
+
+    </select>
+
+    <input type="number" id="buyPrice" placeholder="Buy Price">
+    <input type="number" id="sellPrice" placeholder="Sell Price">
+    <input type="number" id="quantity" placeholder="Quantity">
+
+    <button onclick="addItem()">Add Item</button>
+  </div>
+
+  <!-- Category Boxes -->
+  <div class="dashboard">
+    <div class="box" onclick="openCategory('Processor')">
+      <h2>Processor</h2>
+      <p id="ProcessorCount">0 Items</p>
+    </div>
+
+    <div class="box" onclick="openCategory('Laptop')">
+      <h2>Laptop</h2>
+      <p id="LaptopCount">0 Items</p>
+    </div>
+
+    <div class="box" onclick="openCategory('Mobile')">
+      <h2>Mobile</h2>
+      <p id="MobileCount">0 Items</p>
+    </div>
+    <div class="box" onclick="openCategory('Printer')">
+      <h2>Printer</h2>
+      <p id="PrinterCount">0 Items</p>
+    </div>
+      <div class="box" onclick="openBilling()">
+      <h2>Invoices</h2>
+      <p>Billing & History</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
